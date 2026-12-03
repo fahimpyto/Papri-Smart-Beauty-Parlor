@@ -1,0 +1,6 @@
+/*.html
+  X-Content-Type-Options: nosniff
+  Content-Type: text/html; charset=utf-8
+
+/assets/*
+  X-Content-Type-Options: nosniff
