@@ -1,638 +1,334 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="color-scheme" content="light">
-<meta name="description" content="Papri Smart Beauty Parlor — women-owned beauty parlour in Daulatpur, Khulna. Bridal makeup, facial, hair, mehndi & complete beauty care. Open daily 10 AM – 10 PM. Call 01746-803436.">
-<link rel="icon" href="data:,">
-<title>Papri Smart Beauty Parlor — Daulatpur, Khulna | Bridal, Facial, Hair & Mehndi</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Papri Smart Beauty Parlor — Bridal, Facial, Hair & Makeup in Daulatpur, Khulna | Book on WhatsApp</title>
+<meta name="description" content="Papri Smart Beauty Parlor, Daulatpur, Khulna. Women-owned parlour for bridal makeup, facial, hair and party makeup. Open daily 10 AM–10 PM. Book on WhatsApp: 01746-803436.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,500;1,600&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<style>
-:root{
-  --maroon:#571c26; --maroon-2:#3d121a; --maroon-3:#7a2434;
-  --gold:#b98a2f; --gold-2:#d4af5a; --gold-soft:#f3e6c8;
-  --rose:#c98a8a; --blush:#f7ebe4; --porcelain:#fffaf6; --paper:#fdf6ef;
-  --ink:#2b1d1a; --muted:#7a655e; --line:#ecdccf;
-  --wa:#1faa55; --shadow:0 24px 60px rgba(87,28,38,.16);
-  --radius:22px;
-}
-*{box-sizing:border-box} html{scroll-behavior:smooth}
-body{margin:0;font-family:Manrope,system-ui,sans-serif;color:var(--ink);background:var(--porcelain);overflow-x:hidden}
-img{max-width:100%;display:block} a{color:inherit;text-decoration:none}
-button,[role="button"],select,input,textarea{font:inherit}
-button,[role="button"],select,summary,input:not([type="checkbox"]){min-height:44px}
-h1,h2,h3,.serif{font-family:"Playfair Display",serif}
-.wrap{width:min(1180px,92%);margin:0 auto}
-section{padding:84px 0}
-.eyebrow{letter-spacing:.22em;text-transform:uppercase;font-size:.72rem;font-weight:800;color:var(--gold);display:flex;align-items:center;gap:12px}
-.eyebrow::before{content:"";width:36px;height:1px;background:var(--gold)}
-.sec-head{max-width:680px;margin-bottom:42px}
-.sec-head h2{font-size:clamp(2rem,4.5vw,3.1rem);line-height:1.05;margin:.35rem 0 .7rem;font-weight:700}
-.sec-head p{color:var(--muted);line-height:1.75;margin:0;font-size:1.02rem}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:0 26px;min-height:52px;border-radius:999px;font-weight:800;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:.25s;white-space:nowrap}
-.btn-gold{background:var(--maroon);color:#fff;box-shadow:0 14px 30px rgba(87,28,38,.28)}
-.btn-gold:hover{background:var(--maroon-3);transform:translateY(-2px)}
-.btn-wa{background:var(--wa);color:#fff;box-shadow:0 14px 30px rgba(31,170,85,.28)}
-.btn-wa:hover{filter:brightness(1.06);transform:translateY(-2px)}
-.btn-ghost{background:#fff;border-color:var(--line);color:var(--maroon)}
-.btn-ghost:hover{border-color:var(--gold);transform:translateY(-2px)}
-.chip{display:inline-flex;align-items:center;gap:7px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:.83rem;font-weight:700}
-.dot{width:8px;height:8px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 5px rgba(34,197,94,.15);animation:pulse 2s infinite}
-@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.25)}}
-/* topbar + nav */
-.topbar{background:var(--maroon-2);color:#f7dfc9;font-size:.82rem}
-.topbar .wrap{display:flex;justify-content:space-between;gap:14px;padding:9px 0;flex-wrap:wrap}
-.topbar a{font-weight:700;color:#fff}
-header.nav{position:sticky;top:0;z-index:50;background:rgba(255,250,246,.92);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
-.nav-in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0}
-.logo{display:flex;align-items:center;gap:12px}
-.logo-mark{width:48px;height:48px;border-radius:50%;background:var(--maroon);color:var(--gold-soft);display:grid;place-items:center;font-family:"Playfair Display",serif;font-size:1.45rem;font-weight:800;border:2px solid var(--gold-2);flex:none}
-.logo b{font-family:"Playfair Display",serif;font-size:1.28rem;line-height:1;color:var(--maroon);display:block}
-.logo small{letter-spacing:.18em;text-transform:uppercase;font-size:.62rem;font-weight:800;color:var(--gold)}
-.nav-links{display:flex;gap:26px;font-weight:700;font-size:.92rem}
-.nav-links a{padding:10px 2px}
-.nav-links a:hover{color:var(--maroon-3)}
-.nav-cta{display:flex;gap:10px;align-items:center}
-.burger{display:none;background:#fff;border:1px solid var(--line);border-radius:12px;width:46px;height:46px;cursor:pointer;font-size:1.2rem}
-@media(max-width:900px){.nav-links{display:none;position:absolute;left:4%;right:4%;top:74px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:10px;flex-direction:column;gap:2px;box-shadow:var(--shadow)} .nav-links.open{display:flex} .nav-links a{padding:12px} .burger{display:grid;place-items:center} .nav-book{display:none}}
-/* hero */
-.hero{position:relative;padding:0;background:var(--maroon-2);color:#fff;overflow:hidden}
-.hero-grid{display:grid;grid-template-columns:1.02fr .98fr;min-height:660px}
-.hero-copy{padding:72px 6% 64px max(4vw,24px);display:flex;flex-direction:column;justify-content:center;position:relative;z-index:2}
-.hero-copy .eyebrow{color:var(--gold-2)}
-.hero h1{font-size:clamp(2.7rem,6vw,4.6rem);line-height:.98;margin:16px 0 18px;font-weight:700}
-.hero h1 em{font-family:"Cormorant Garamond",serif;font-style:italic;font-weight:600;color:var(--gold-2)}
-.hero p.lead{color:#f3ddd0;line-height:1.8;max-width:520px;margin:0 0 26px;font-size:1.05rem}
-.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:26px}
-.hero .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.35)}
-.hero .btn-ghost:hover{border-color:var(--gold-2)}
-.hero-meta{display:flex;gap:10px;flex-wrap:wrap}
-.hero-meta .chip{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.16);color:#ffeeda}
-.stars{color:#f5b942;letter-spacing:2px}
-.hero-photo{position:relative;min-height:420px;overflow:hidden}
-.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:center;animation:kenburns 18s ease-in-out infinite alternate}
-@keyframes kenburns{from{transform:scale(1)}to{transform:scale(1.09) translateX(-1.5%)}}
-.hero-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--maroon-2) 0%,transparent 22%),linear-gradient(0deg,rgba(61,18,26,.45),transparent 45%)}
-.rating-card{position:absolute;z-index:3;left:22px;bottom:22px;background:rgba(255,255,255,.96);color:var(--ink);border-radius:16px;padding:14px 18px;box-shadow:var(--shadow);display:flex;gap:14px;align-items:center}
-.rating-card b{font-family:"Playfair Display",serif;font-size:1.9rem;color:var(--maroon);line-height:1}
-.rating-card small{color:var(--muted);font-weight:700;display:block;line-height:1.45}
-.petals{position:absolute;inset:0;pointer-events:none;z-index:1}
-.petal{position:absolute;top:-30px;border-radius:60% 0 60% 0;background:linear-gradient(135deg,#e8b4b8,#c97b84);opacity:.5;animation:fall linear infinite}
-@keyframes fall{to{transform:translateY(110vh) rotate(320deg)}}
-@media(max-width:900px){.hero-grid{grid-template-columns:1fr;min-height:0}.hero-copy{padding:52px 5% 42px}.hero-photo{min-height:380px}}
-/* marquee */
-.marquee{background:var(--gold-soft);border-block:1px solid #e7d3a8;overflow:hidden;padding:13px 0}
-.marquee-track{display:flex;gap:0;width:max-content;animation:scroll 26s linear infinite;font-family:"Cormorant Garamond",serif;font-size:1.25rem;font-weight:600;color:var(--maroon);white-space:nowrap}
-.marquee-track span{padding:0 18px}
-.marquee-track i{color:var(--gold);font-style:normal}
-@keyframes scroll{to{transform:translateX(-50%)}}
-/* stats */
-.stats{background:#fff;border-bottom:1px solid var(--line)}
-.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:34px 0}
-.stat{text-align:center}
-.stat b{font-family:"Playfair Display",serif;font-size:2.1rem;color:var(--maroon);display:block;line-height:1}
-.stat span{font-size:.82rem;font-weight:700;color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
-@media(max-width:760px){.stats .wrap{grid-template-columns:1fr 1fr}}
-/* about */
-.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:54px;align-items:center}
-.about-copy h2{font-size:clamp(2rem,4vw,2.9rem);line-height:1.08;margin:.4rem 0 1rem}
-.about-copy p{color:var(--muted);line-height:1.85}
-.checks{list-style:none;padding:0;margin:22px 0;display:grid;gap:12px}
-.checks li{display:flex;gap:12px;font-weight:600;align-items:flex-start;line-height:1.5}
-.checks li::before{content:"✦";color:var(--gold);flex:none}
-.collage{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.collage img{border-radius:var(--radius);object-fit:cover;width:100%;height:100%}
-.collage .tall{grid-row:span 2;height:100%;min-height:420px}
-.collage .sq{height:203px}
-.float-badge{background:var(--maroon);color:#fff;border-radius:16px;padding:16px 18px;margin-top:14px;display:flex;justify-content:space-between;align-items:center;gap:12px}
-.float-badge b{font-family:"Playfair Display",serif;font-size:1.15rem}
-.float-badge span{color:#f0cf9f;font-size:.85rem;font-weight:700}
-@media(max-width:900px){.about-grid{grid-template-columns:1fr}}
-/* services */
-#services{background:linear-gradient(180deg,#fff,#fdf1e7)}
-.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.svc{background:#fff;border:1px solid var(--line);border-radius:24px;overflow:hidden;transition:.3s;display:flex;flex-direction:column}
-.svc:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#e2c491}
-.svc figure{margin:0;height:215px;overflow:hidden;position:relative}
-.svc figure img{width:100%;height:100%;object-fit:cover;transition:.6s}
-.svc:hover figure img{transform:scale(1.07)}
-.svc .tag{position:absolute;top:14px;left:14px;background:rgba(61,18,26,.88);color:#ffe9bd;padding:6px 12px;border-radius:999px;font-size:.72rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
-.svc-body{padding:22px 22px 24px;display:flex;flex-direction:column;flex:1}
-.svc-body h3{margin:0 0 8px;font-size:1.32rem;color:var(--maroon)}
-.svc-body p{color:var(--muted);line-height:1.65;margin:0 0 16px;font-size:.94rem;flex:1}
-.price-row{display:flex;align-items:baseline;justify-content:space-between;gap:10px;border-top:1px dashed var(--line);padding-top:14px}
-.price-row small{color:var(--muted);font-weight:700}
-.price{font-family:"Playfair Display",serif;font-size:1.35rem;color:var(--maroon);font-weight:800}
-.price s{color:#b7a49c;font-size:.95rem;margin-right:6px;font-weight:500}
-.book-link{font-weight:800;color:var(--gold);font-size:.9rem}
-@media(max-width:980px){.svc-grid{grid-template-columns:1fr 1fr}}
-@media(max-width:620px){.svc-grid{grid-template-columns:1fr}}
-/* packages */
-#packages{background:var(--maroon-2);color:#fff;position:relative;overflow:hidden}
-#packages .sec-head h2{color:#fff} #packages .sec-head p{color:#eccfb9}
-.pkg-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;align-items:stretch}
-.pkg{background:#fff;color:var(--ink);border-radius:26px;padding:30px 26px;position:relative;display:flex;flex-direction:column}
-.pkg.featured{background:linear-gradient(180deg,#fff8ea,#fff);border:2px solid var(--gold-2);transform:translateY(-10px);box-shadow:0 30px 70px rgba(0,0,0,.35)}
-.pkg .ribbon{position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:var(--gold);color:#fff;font-size:.72rem;font-weight:800;letter-spacing:.12em;padding:7px 16px;border-radius:999px;text-transform:uppercase;white-space:nowrap}
-.pkg h3{font-size:1.5rem;color:var(--maroon);margin:6px 0 4px;text-align:center}
-.pkg .for{text-align:center;color:var(--muted);font-size:.9rem;font-weight:600}
-.pkg .amount{text-align:center;margin:18px 0 4px}
-.pkg .amount b{font-family:"Playfair Display",serif;font-size:2.6rem;color:var(--maroon)}
-.pkg .amount s{color:#b7a49c;font-size:1.1rem;margin-right:8px}
-.pkg .per{text-align:center;color:var(--muted);font-size:.85rem;margin-bottom:18px}
-.pkg ul{list-style:none;padding:0;margin:0 0 24px;display:grid;gap:11px;flex:1}
-.pkg li{display:flex;gap:10px;line-height:1.5;font-size:.95rem}
-.pkg li::before{content:"✓";color:var(--gold);font-weight:900;flex:none}
-.pkg .btn{width:100%}
-.price-note{margin-top:26px;text-align:center;color:#d9bfa9;font-size:.86rem}
-@media(max-width:980px){.pkg-grid{grid-template-columns:1fr;max-width:520px;margin:0 auto}.pkg.featured{transform:none}}
-/* gallery */
-.gal-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-.gal-grid button{border:0;padding:0;border-radius:18px;overflow:hidden;cursor:pointer;background:none;height:260px;position:relative}
-.gal-grid button.tall{grid-row:span 2;height:534px}
-.gal-grid img{width:100%;height:100%;object-fit:cover;transition:.6s}
-.gal-grid button:hover img{transform:scale(1.08)}
-.gal-grid button::after{content:"View  +";position:absolute;left:12px;bottom:12px;background:rgba(61,18,26,.85);color:#ffe9bd;font-size:.75rem;font-weight:800;padding:7px 12px;border-radius:999px;opacity:0;transition:.3s}
-.gal-grid button:hover::after{opacity:1}
-@media(max-width:900px){.gal-grid{grid-template-columns:1fr 1fr}.gal-grid button{height:210px}.gal-grid button.tall{height:434px}}
-/* reviews */
-#reviews{background:#fff}
-.rev-card{max-width:820px;margin:0 auto;text-align:center;border:1px solid var(--line);border-radius:28px;padding:44px 30px;background:linear-gradient(180deg,#fffaf3,#fff);box-shadow:0 18px 45px rgba(87,28,38,.08)}
-.rev-card .big{font-family:"Playfair Display",serif;font-size:4.2rem;color:var(--maroon);line-height:1}
-.rev-card .stars{font-size:1.5rem}
-.rev-card p{color:var(--muted);line-height:1.8;max-width:560px;margin:14px auto 24px}
-/* visit / booking */
-.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:stretch}
-.info-card,.book-card{border:1px solid var(--line);border-radius:26px;background:#fff;padding:30px}
-.info-row{display:flex;gap:16px;padding:16px 0;border-bottom:1px solid #f3e7db}
-.info-row:last-of-type{border-bottom:0}
-.info-ico{width:48px;height:48px;border-radius:14px;background:var(--blush);display:grid;place-items:center;font-size:1.25rem;flex:none}
-.info-row b{display:block;margin-bottom:3px}
-.info-row p{margin:0;color:var(--muted);line-height:1.6}
-.hours{width:100%;border-collapse:collapse;margin-top:8px;font-size:.95rem}
-.hours td{padding:9px 0;border-bottom:1px dashed var(--line)}
-.hours td:last-child{text-align:right;font-weight:800;color:var(--maroon);white-space:nowrap}
-.hours tr.today td{color:var(--gold);font-weight:800}
-@media(max-width:480px){.hours{font-size:.86rem}}
-.map-card{margin-top:18px;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:var(--maroon-2);color:#fff}
-.map-card img{width:100%;height:150px;object-fit:cover;opacity:.92}
-.map-card-body{padding:18px}
-.map-card-body b{font-family:"Playfair Display",serif;font-size:1.12rem;display:block;margin-bottom:4px}
-.map-card-body p{margin:0 0 14px;color:#eccfb9;line-height:1.6;font-size:.92rem}
-.map-card-actions{display:grid;gap:10px}
-.map-card-actions .btn{width:100%}
-.book-card{background:var(--maroon);color:#fff;border-color:var(--maroon)}
-.book-card h3{font-size:1.7rem;margin:0 0 6px}
-.book-card>p{color:#eccfb9;line-height:1.7;margin:0 0 20px}
-.field{margin-bottom:14px}
-.field label{display:block;font-size:.82rem;font-weight:800;letter-spacing:.05em;margin-bottom:7px;color:#ffe1b8;text-transform:uppercase}
-.field input,.field select,.field textarea{width:100%;border:2px solid transparent;background:#fff;color:var(--ink);border-radius:12px;padding:0 14px;min-height:54px;outline:none;font-size:16px;color-scheme:light;-webkit-appearance:none;appearance:none}
-.field select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9'%3E%3Cpath d='M1 1l6 6 6-6' fill='none' stroke='%23571c26' stroke-width='2'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;padding-right:40px}
-.field textarea{padding:12px 14px;min-height:84px;resize:vertical;-webkit-appearance:none}
-.field input::placeholder,.field textarea::placeholder{color:#a08b80}
-.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--gold-2);box-shadow:0 0 0 4px rgba(212,175,90,.25)}
-.field.invalid input,.field.invalid select{border-color:#ff9d8a;box-shadow:0 0 0 4px rgba(255,120,90,.22)}
-.f2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.book-card .btn{width:100%;margin-top:6px}
-.book-alt{text-align:center;margin-top:14px;font-size:.9rem;color:#eccfb9}
-.book-alt a{color:#fff;font-weight:800;text-decoration:underline}
-#book{scroll-margin-top:96px}
-.how-steps{list-style:none;padding:0;margin:0 0 20px;display:grid;gap:9px;counter-reset:step}
-.how-steps li{display:flex;gap:11px;align-items:flex-start;color:#f6e3d3;line-height:1.55;font-size:.94rem}
-.how-steps b{flex:none;width:24px;height:24px;border-radius:50%;background:var(--gold);color:#fff;display:grid;place-items:center;font-size:.8rem;margin-top:1px}
-.wa-preview{background:rgba(255,255,255,.09);border:1px dashed rgba(255,255,255,.35);border-radius:14px;padding:13px 15px;margin:4px 0 14px}
-.wa-preview span{display:block;font-size:.72rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#ffe1b8;margin-bottom:6px}
-.wa-preview p{margin:0;color:#fff;line-height:1.6;font-size:.92rem;white-space:pre-line;user-select:text;-webkit-user-select:text}
-.form-error{background:rgba(255,90,60,.16);border:1px solid rgba(255,150,130,.55);color:#ffd9d2;border-radius:12px;padding:11px 14px;font-size:.92rem;font-weight:700;line-height:1.5;margin:0 0 12px}
-.book-status{margin:12px 0 0;text-align:center;color:#ffe1b8;font-size:.92rem;line-height:1.6;min-height:1.2em}
-.copy-btn{width:100%;margin-top:10px;background:transparent;border:1px solid rgba(255,255,255,.4);color:#fff;border-radius:999px;min-height:48px;font-weight:800;cursor:pointer;font-size:.92rem}
-.copy-btn:hover{border-color:var(--gold-2);color:#ffe1b8}
-@media(max-width:900px){.visit-grid{grid-template-columns:1fr}.f2{grid-template-columns:1fr}}
-/* footer */
-footer{background:#2a0d13;color:#d9bfa9;padding:54px 0 110px}
-.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:34px}
-footer h4{color:#fff;font-family:"Playfair Display",serif;margin:0 0 14px;font-size:1.15rem}
-footer a{display:block;padding:6px 0;line-height:1.5}
-footer a:hover{color:#fff}
-footer p{line-height:1.75;margin:0}
-.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:36px;padding-top:20px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:.86rem}
-@media(max-width:800px){.foot-grid{grid-template-columns:1fr}}
-/* floating */
-.float-bar{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:60;display:none;gap:10px}
-.float-bar a{flex:1;min-height:54px;border-radius:999px;display:flex;align-items:center;justify-content:center;font-weight:800;color:#fff;box-shadow:0 16px 34px rgba(0,0,0,.25)}
-.float-bar .call{background:var(--maroon)} .float-bar .wa{background:var(--wa)}
-@media(max-width:760px){.float-bar{display:flex} section{padding:62px 0}}
-/* lightbox */
-.lightbox{position:fixed;inset:0;background:rgba(20,5,8,.92);z-index:100;display:none;place-items:center;padding:20px}
-.lightbox.open{display:grid}
-.lightbox img{max-height:84vh;max-width:94vw;border-radius:16px;box-shadow:0 30px 80px rgba(0,0,0,.5)}
-.lightbox button{position:absolute;top:16px;right:16px;width:48px;height:48px;border-radius:50%;border:0;background:#fff;font-size:1.3rem;cursor:pointer}
-/* reveal */
-.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s ease}
-.reveal.in{opacity:1;transform:none}
-.reveal.d1{transition-delay:.08s}.reveal.d2{transition-delay:.16s}.reveal.d3{transition-delay:.24s}
-@media (prefers-reduced-motion: reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"HairSalon","name":"Papri Smart Beauty Parlor","telephone":"+8801746803436","address":{"@type":"PostalAddress","streetAddress":"Day Night College Road, Daulatpur","addressLocality":"Khulna","postalCode":"9202","addressCountry":"BD"},"openingHours":"Mo-Su 10:00-22:00","aggregateRating":{"@type":"AggregateRating","ratingValue":"5.0","reviewCount":"5"}}
+</script>
 </head>
 <body>
 
-<div class="topbar"><div class="wrap">
-  <span>📍 Day Night College Road, Daulatpur, Khulna 9202</span>
-  <span>Open Daily 10:00 AM – 10:00 PM &nbsp;·&nbsp; Call / WhatsApp <a href="tel:+8801746803436">01746-803436</a></span>
-</div></div>
-
-<header class="nav"><div class="wrap nav-in">
+<header class="header" id="header">
   <a class="logo" href="#top" aria-label="Papri Smart Beauty Parlor home">
     <span class="logo-mark">P</span>
-    <span><b>Papri Smart</b><small>Beauty Parlor · Khulna</small></span>
+    <span class="logo-text">Papri <small>SMART BEAUTY PARLOR</small></span>
   </a>
-  <nav class="nav-links" id="navLinks">
-    <a href="#about">About</a><a href="#services">Services</a><a href="#packages">Packages</a><a href="#gallery">Gallery</a><a href="#visit">Visit Us</a>
+  <nav class="nav" aria-label="Main">
+    <a href="#services">Services</a><a href="#bridal">Bridal</a><a href="#gallery">Gallery</a><a href="#reviews">Reviews</a><a href="#visit">Visit</a>
   </nav>
-  <div class="nav-cta">
-    <a class="btn btn-gold nav-book" href="#book" style="min-height:46px">Book Appointment</a>
-    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">☰</button>
+  <div class="header-actions">
+    <a class="icon-btn" href="tel:+8801746803436" aria-label="Call Papri">☎</a>
+    <a class="btn btn-maroon" href="#booking">Book Now</a>
   </div>
-</div></header>
+</header>
 
 <main id="top">
-<!-- HERO -->
-<section class="hero" style="padding:0">
-  <div class="petals" id="petals" aria-hidden="true"></div>
-  <div class="hero-grid">
-    <div class="hero-copy">
-      <div class="eyebrow">Women-Owned · Daulatpur, Khulna</div>
-      <h1>Your day,<br>your glow,<br><em>beautifully done.</em></h1>
-      <p class="lead">Papri Smart Beauty Parlor is Khulna's loved destination for bridal makeovers, signature facials, hair artistry and mehndi — cared for by women, for women, in the heart of Daulatpur.</p>
-      <div class="hero-actions">
-        <a class="btn btn-wa" href="https://wa.me/8801746803436?text=Hello%20Papri%20Smart%20Beauty%20Parlor%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener">💬 Book on WhatsApp</a>
-        <a class="btn btn-ghost" href="#services">Explore Services ↓</a>
+
+  <!-- HERO: split editorial — Sassoon restraint + Tiara split -->
+  <section class="hero">
+    <div class="hero-copy reveal">
+      <p class="eyebrow"><span class="gold-line"></span> Daulatpur · Khulna · Women-Owned</p>
+      <h1>Bridal &amp; beauty,<br>done with care.</h1>
+      <p class="hero-sub">Bridal makeup, facials, hair and party looks — in a calm, women-only parlour on Day Night College Road.</p>
+      <p class="hero-proof">★★★★★ <strong>5.0 on Google</strong> &nbsp;·&nbsp; ~26K followers on Facebook &nbsp;·&nbsp; Since 2021</p>
+      <div class="hero-ctas">
+        <a class="btn btn-maroon btn-lg" data-book-service="General Booking" href="https://wa.me/8801746803436?text=Hello%20Papri%20Smart%20Beauty%20Parlor%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener">Book on WhatsApp</a>
+        <a class="btn btn-outline btn-lg" href="#services">See Services</a>
       </div>
-      <div class="hero-meta">
-        <span class="chip"><span class="stars">★★★★★</span> 5.0 on Google</span>
-        <span class="chip"><span class="dot" id="openDot"></span><span id="openText">Open today · 10 AM – 10 PM</span></span>
-        <span class="chip">👩 Women-Owned Parlour</span>
+      <p class="hero-hours"><span class="live-dot" aria-hidden="true"></span> 10:00 AM – 10:00 PM · Open Daily</p>
+    </div>
+    <div class="hero-media reveal">
+      <img src="assets/owner-hero.jpg" alt="Owner of Papri Smart Beauty Parlor, Daulatpur, Khulna, holding makeup brushes" width="1296" height="1616">
+      <div class="hero-badge"><span>Meet the Owner</span><strong>Papri — Owner &amp; Lead Artist</strong></div>
+    </div>
+  </section>
+
+  <!-- TRUST BAR: static, no counters -->
+  <section class="trust" aria-label="Why trust Papri">
+    <div>★ <strong>5.0</strong> Google rating</div>
+    <div>♀ <strong>Women-owned</strong> &amp; women-only comfort</div>
+    <div>♥ <strong>26K+</strong> Facebook community</div>
+    <div>◷ <strong>Open daily</strong> 10 AM – 10 PM</div>
+  </section>
+
+  <!-- SERVICES: Lakmé / Townhouse menu model -->
+  <section class="section" id="services">
+    <div class="section-head reveal">
+      <p class="eyebrow"><span class="gold-line"></span> Services</p>
+      <h2>What we do, clearly.</h2>
+      <p>Duration for every service. Final price is confirmed honestly on WhatsApp before you come — no surprises at the parlour.</p>
+    </div>
+    <div class="menu">
+      <article class="menu-row reveal">
+        <img src="assets/service-bridal.jpg" alt="Bridal makeup service at Papri, Khulna" loading="lazy">
+        <div class="menu-main"><h3>Bridal Makeup</h3><p>Full bridal look with hairstyling and setting — planned with you before the day. Real poster prices below in the Bridal section.</p><span class="meta">3–4 hours · By appointment</span></div>
+        <div class="menu-side"><span class="price-note">Tk 3,000 – Tk 15,000</span><a class="book-link" href="https://wa.me/8801746803436?text=Hello%20Papri%2C%20I%20want%20to%20enquire%20about%20Bridal%20Makeup%20(Bou%20Saj)." target="_blank" rel="noopener">Book this →</a></div>
+      </article>
+      <article class="menu-row reveal">
+        <img src="assets/service-party.jpg" alt="Party and reception makeup at Papri, Khulna" loading="lazy">
+        <div class="menu-main"><h3>Party &amp; Reception Makeup</h3><p>Soft glam or full glam for holud, walima, reception and photoshoots.</p><span class="meta">60–90 minutes</span></div>
+        <div class="menu-side"><span class="price-note">Price on enquiry</span><a class="book-link" href="https://wa.me/8801746803436?text=Hello%20Papri%2C%20I%20want%20to%20enquire%20about%20Party%20Makeup." target="_blank" rel="noopener">Book this →</a></div>
+      </article>
+      <article class="menu-row reveal">
+        <img src="assets/service-facial.jpg" alt="Signature facial and skin care at Papri, Khulna" loading="lazy">
+        <div class="menu-main"><h3>Signature Facial &amp; Skin Care</h3><p>Deep-cleansing and glow facials chosen for your skin type, with gentle care.</p><span class="meta">45–75 minutes</span></div>
+        <div class="menu-side"><span class="price-note">Price on enquiry</span><a class="book-link" href="https://wa.me/8801746803436?text=Hello%20Papri%2C%20I%20want%20to%20enquire%20about%20a%20Facial." target="_blank" rel="noopener">Book this →</a></div>
+      </article>
+      <article class="menu-row reveal">
+        <img src="assets/service-hair.jpg" alt="Hair cut, colour and care at Papri, Khulna" loading="lazy">
+        <div class="menu-main"><h3>Hair Cut, Colour &amp; Care</h3><p>Cuts, colour, treatment and bridal hair decoration — styled to suit you.</p><span class="meta">45 minutes – 2 hours</span></div>
+        <div class="menu-side"><span class="price-note">Price on enquiry</span><a class="book-link" href="https://wa.me/8801746803436?text=Hello%20Papri%2C%20I%20want%20to%20enquire%20about%20Hair%20service." target="_blank" rel="noopener">Book this →</a></div>
+      </article>
+      <article class="menu-row reveal">
+        <img src="assets/service-pedicure.jpg" alt="Manicure and pedicure at Papri, Khulna" loading="lazy">
+        <div class="menu-main"><h3>Manicure &amp; Pedicure</h3><p>Relaxing hand and foot care, shaping, massage and polish.</p><span class="meta">45–60 minutes</span></div>
+        <div class="menu-side"><span class="price-note">Price on enquiry</span><a class="book-link" href="https://wa.me/8801746803436?text=Hello%20Papri%2C%20I%20want%20to%20enquire%20about%20Manicure%20%26%20Pedicure." target="_blank" rel="noopener">Book this →</a></div>
+      </article>
+      <article class="menu-row reveal">
+        <img src="assets/service-grooming.jpg" alt="Threading and waxing at Papri, Khulna" loading="lazy">
+        <div class="menu-main"><h3>Threading, Waxing &amp; Grooming</h3><p>Eyebrow shaping, threading and waxing — quick, careful, hygienic. Threading prices are in the price menu below.</p><span class="meta">15–45 minutes</span></div>
+        <div class="menu-side"><span class="price-note">Threading Tk 30 – Tk 100</span><a class="book-link" href="https://wa.me/8801746803436?text=Hello%20Papri%2C%20I%20want%20to%20enquire%20about%20Threading%20%2F%20Waxing." target="_blank" rel="noopener">Book this →</a></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- MASSAGE PRICE MENU: real prices from Papri's own poster, 4 Dec 2026 -->
+  <section class="section sand" id="massage">
+    <div class="section-head reveal">
+      <p class="eyebrow"><span class="gold-line"></span> Massage · Real Prices</p>
+      <h2>Massage menu, with prices.</h2>
+      <p>These are Papri’s real poster prices — no enquiry needed for massage. Tap any item to book it on WhatsApp.</p>
+    </div>
+    <div class="price-cols">
+      <div class="price-card reveal">
+        <h3>Massage</h3>
+        <table class="price-table">
+          <tr><td>Herbal Massage</td><td>Tk 200</td><td><a href="https://wa.me/8801746803436?text=Hello%20Papri%2C%20I%20want%20to%20book%20Herbal%20Massage%20(Tk%20200)." target="_blank" rel="noopener">Book</a></td></tr>
+          <tr><td>Foot Massage</td><td>Tk 300</td><td><a href="https://wa.me/8801746803436?text=Hello%20Papri%2C%20I%20want%20to%20book%20Foot%20Massage%20(Tk%20300)." target="_blank" rel="noopener">Book</a></td></tr>
+          <tr><td>Acne Massage</td><td>Tk 300</td><td><a href="https://wa.me/8801746803436?text=Hello%20Papri%2C%20I%20want%20to%20book%20Acne%20Massage%20(Tk%20300)." target="_blank" rel="noopener">Book</a></td></tr>
+          <tr><td>Gold Massage</td><td>Tk 300</td><td><a href="https://wa.me/8801746803436?text=Hello%20Papri%2C%20I%20want%20to%20book%20Gold%20Massage%20(Tk%20300)." target="_blank" rel="noopener">Book</a></td></tr>
+          <tr><td>Aroma Massage</td><td>Tk 400</td><td><a href="https://wa.me/8801746803436?text=Hello%20Papri%2C%20I%20want%20to%20book%20Aroma%20Massage%20(Tk%20400)." target="_blank" rel="noopener">Book</a></td></tr>
+          <tr><td>Biotique Massage</td><td>Tk 400</td><td><a href="https://wa.me/8801746803436?text=Hello%20Papri%2C%20I%20want%20to%20book%20Biotique%20Massage%20(Tk%20400)." target="_blank" rel="noopener">Book</a></td></tr>
+        </table>
+      </div>
+      <div class="price-card reveal">
+        <h3>Oil Massage</h3>
+        <table class="price-table">
+          <tr><td>Normal Oil Massage</td><td>Tk 150</td><td><a href="https://wa.me/8801746803436?text=Hello%20Papri%2C%20I%20want%20to%20book%20Normal%20Oil%20Massage%20(Tk%20150)." target="_blank" rel="noopener">Book</a></td></tr>
+          <tr><td>Hot Oil Massage</td><td>Tk 200</td><td><a href="https://wa.me/8801746803436?text=Hello%20Papri%2C%20I%20want%20to%20book%20Hot%20Oil%20Massage%20(Tk%20200)." target="_blank" rel="noopener">Book</a></td></tr>
+          <tr><td>Protein Oil Massage</td><td>Tk 200</td><td><a href="https://wa.me/8801746803436?text=Hello%20Papri%2C%20I%20want%20to%20book%20Protein%20Oil%20Massage%20(Tk%20200)." target="_blank" rel="noopener">Book</a></td></tr>
+          <tr><td>Hair Shampoo Wash</td><td>Tk 300</td><td><a href="https://wa.me/8801746803436?text=Hello%20Papri%2C%20I%20want%20to%20book%20Hair%20Shampoo%20Wash%20(Tk%20300)." target="_blank" rel="noopener">Book</a></td></tr>
+        </table>
+        <p class="note">Real in-parlour prices — no hidden charges.</p>
       </div>
     </div>
-    <div class="hero-photo">
-      <img src="assets/img01.jpg" alt="Bangladeshi bride in red and gold bridal makeup and jewellery" fetchpriority="high">
-      <div class="rating-card"><b>5.0</b><span><span class="stars">★★★★★</span><br>Google Rating<br>Daulatpur, Khulna</span></div>
+    <div class="price-cols one">
+      <div class="price-card reveal">
+        <h3>Threading — Real Prices</h3>
+        <table class="price-table">
+          <tr><td>Eyebrow Pluck</td><td>Tk 40</td><td><a href="https://wa.me/8801746803436?text=Hello%20Papri%2C%20I%20want%20to%20book%20Eyebrow%20Pluck%20(Tk%2040)." target="_blank" rel="noopener">Book</a></td></tr>
+          <tr><td>Upper Lip</td><td>Tk 30</td><td><a href="https://wa.me/8801746803436?text=Hello%20Papri%2C%20I%20want%20to%20book%20Upper%20Lip%20Threading%20(Tk%2030)." target="_blank" rel="noopener">Book</a></td></tr>
+          <tr><td>Lower Lip</td><td>Tk 30</td><td><a href="https://wa.me/8801746803436?text=Hello%20Papri%2C%20I%20want%20to%20book%20Lower%20Lip%20Threading%20(Tk%2030)." target="_blank" rel="noopener">Book</a></td></tr>
+          <tr><td>Full Face Threading</td><td>Tk 100</td><td><a href="https://wa.me/8801746803436?text=Hello%20Papri%2C%20I%20want%20to%20book%20Full%20Face%20Threading%20(Tk%20100)." target="_blank" rel="noopener">Book</a></td></tr>
+        </table>
+        <p class="note">Real in-parlour prices — no hidden charges.</p>
+      </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<div class="marquee" aria-hidden="true"><div class="marquee-track" id="marqueeTrack"></div></div>
-
-<!-- STATS -->
-<div class="stats"><div class="wrap">
-  <div class="stat reveal"><b><span class="count" data-to="5" data-dec="1">0</span>★</b><span>Google Rating</span></div>
-  <div class="stat reveal d1"><b><span class="count" data-to="26">0</span>K+</b><span>Facebook Followers</span></div>
-  <div class="stat reveal d2"><b><span class="count" data-to="12">0</span> hrs</b><span>Open Every Day</span></div>
-  <div class="stat reveal d3"><b>Since <span class="count" data-to="2021">0</span></b><span>Our Facebook Page</span></div>
-</div></div>
-
-<!-- ABOUT -->
-<section id="about"><div class="wrap about-grid">
-  <div class="about-copy">
-    <div class="eyebrow">About Papri</div>
-    <h2>A parlour built on trust, care &amp; a woman's touch</h2>
-    <p>Tucked along Day Night College Road in Daulatpur, Papri Smart Beauty Parlor has grown into one of Khulna's most followed beauty destinations — with a community of over <strong>26,000 followers</strong> on Facebook since 2021.</p>
-    <p>From a bride's most important morning to a simple weekend facial, every guest is welcomed like family. As a proudly <strong>women-owned</strong> parlour, privacy, comfort and honest care come first — always.</p>
-    <ul class="checks">
-      <li>Complete bridal &amp; party makeovers with hair, saree draping &amp; finishing</li>
-      <li>Signature facials and skin care for every skin type</li>
-      <li>Hair cutting, colour, spa, rebonding &amp; treatments</li>
-      <li>Bridal mehndi, manicure, pedicure &amp; full beauty care under one roof</li>
-    </ul>
-    <div style="display:flex;gap:12px;flex-wrap:wrap">
-      <a class="btn btn-gold" href="https://www.facebook.com/profile.php?id=100063988875515&amp;rdid=tO5h58OefImYFbLJ&amp;share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1GjkDYRuss%2F#" target="_blank" rel="noopener">Follow on Facebook</a>
-      <a class="btn btn-ghost" href="https://maps.app.goo.gl/iJRZ5Y7wekCKifJP6" target="_blank" rel="noopener">📍 Get Directions</a>
+  <!-- BRIDAL: the ONLY dark section -->
+  <section class="section bridal" id="bridal">
+    <div class="section-head reveal">
+      <p class="eyebrow light"><span class="gold-line"></span> Signature Bridal</p>
+      <h2>Your day, in three calm steps.</h2>
+      <p class="light-p">No rush, no confusion. We plan your look before the day, so the day itself feels easy.</p>
     </div>
-  </div>
-  <div>
-    <div class="collage reveal d1">
-      <img class="tall" src="assets/img02.webp" alt="Bride in full traditional Bangladeshi bridal look with gold jewellery">
-      <img class="sq" src="assets/img03.jpg" alt="Relaxing facial treatment">
-      <img class="sq" src="assets/img04.webp" alt="Hair styling in an elegant salon setting">
+    <div class="steps reveal">
+      <div><span>01</span><h3>Consultation</h3><p>Tell us your date, outfit and the look you love — on WhatsApp or in person.</p></div>
+      <div><span>02</span><h3>Planning &amp; Trial</h3><p>We agree the makeup, hair and timing, and confirm the full price in advance.</p></div>
+      <div><span>03</span><h3>Your Day</h3><p>Arrive, relax, and let our team do the rest — on time and with care.</p></div>
     </div>
-    <div class="float-badge"><span><b>Open Every Single Day</b><br><span>10:00 AM – 10:00 PM · Including Fridays</span></span><a class="btn btn-wa" href="tel:+8801746803436" style="background:#fff;color:var(--maroon);min-height:46px">Call Now</a></div>
-  </div>
-</div></section>
-
-<!-- SERVICES -->
-<section id="services"><div class="wrap">
-  <div class="sec-head reveal">
-    <div class="eyebrow">Our Services</div>
-    <h2>Everything you need to feel beautiful</h2>
-    <p>Honest, gentle care with premium products. Choose your service and book in one tap — walk-ins are welcome too.</p>
-  </div>
-  <div class="svc-grid">
-    <article class="svc"><figure><img src="assets/img01.jpg" alt="Signature bridal makeup look" loading="lazy"><span class="tag">Most Loved</span></figure><div class="svc-body"><h3>Signature Bridal Makeup</h3><p>Complete bridal makeover — HD makeup, hairstyling, saree/lehenga setting, lashes &amp; finishing for your perfect day.</p><div class="price-row"><span class="price"><s>৳8,500</s>৳6,500 <small>onwards</small></span><a class="book-link" href="#book" data-service="Signature Bridal Makeup">Book →</a></div></div></article>
-
-    <article class="svc"><figure><img src="assets/img05.jpg" alt="Party and reception makeup application" loading="lazy"><span class="tag">Party Look</span></figure><div class="svc-body"><h3>Party &amp; Reception Makeup</h3><p>Glamorous yet natural party makeup with hairstyling — perfect for receptions, holud, birthdays &amp; special evenings.</p><div class="price-row"><span class="price"><s>৳2,500</s>৳1,800 <small>onwards</small></span><a class="book-link" href="#book" data-service="Party & Reception Makeup">Book →</a></div></div></article>
-
-    <article class="svc"><figure><img src="assets/img06.jpg" alt="Signature glow facial treatment" loading="lazy"><span class="tag">Skin Care</span></figure><div class="svc-body"><h3>Signature Facial &amp; Skin Care</h3><p>Deep-cleansing, brightening and hydrating facials with gentle massage — for an instant, healthy, lit-from-within glow.</p><div class="price-row"><span class="price"><s>৳1,500</s>৳1,000 <small>onwards</small></span><a class="book-link" href="#book" data-service="Signature Facial & Skin Care">Book →</a></div></div></article>
-
-    <article class="svc"><figure><img src="assets/img07.webp" alt="Hair cutting and styling in the studio" loading="lazy"><span class="tag">Hair</span></figure><div class="svc-body"><h3>Hair Cut, Spa &amp; Treatment</h3><p>Trendy cuts, nourishing hair spa, keratin and damage-repair treatments that bring shine and life back to your hair.</p><div class="price-row"><span class="price"><s>৳800</s>৳500 <small>onwards</small></span><a class="book-link" href="#book" data-service="Hair Cut, Spa & Treatment">Book →</a></div></div></article>
-
-    <article class="svc"><figure><img src="assets/img04.webp" alt="Hair colour and smooth styling result" loading="lazy"><span class="tag">Colour</span></figure><div class="svc-body"><h3>Hair Colour &amp; Rebonding</h3><p>Global colour, highlights, balayage and smooth rebonding / straightening — done gently, finished beautifully.</p><div class="price-row"><span class="price"><s>৳5,500</s>৳3,500 <small>onwards</small></span><a class="book-link" href="#book" data-service="Hair Colour & Rebonding">Book →</a></div></div></article>
-
-    <article class="svc"><figure><img src="assets/img08.jpg" alt="Intricate bridal mehndi on both hands" loading="lazy"><span class="tag">Mehndi</span></figure><div class="svc-body"><h3>Bridal Mehndi &amp; Mani-Pedi</h3><p>Intricate bridal mehndi for both hands, plus relaxing manicure &amp; pedicure care for soft, polished hands and feet.</p><div class="price-row"><span class="price"><s>৳1,800</s>৳1,200 <small>onwards</small></span><a class="book-link" href="#book" data-service="Bridal Mehndi & Mani-Pedi">Book →</a></div></div></article>
-  </div>
-  <p style="text-align:center;color:var(--muted);margin:26px 0 0;font-size:.92rem">Threading, waxing, clean-up, bleach &amp; more also available in-parlour — call <a href="tel:+8801746803436" style="font-weight:800;color:var(--maroon)">01746-803436</a> for today's availability.</p>
-</div></section>
-
-<!-- PACKAGES -->
-<section id="packages"><div class="wrap">
-  <div class="sec-head reveal">
-    <div class="eyebrow" style="color:var(--gold-2)">Value Packages</div>
-    <h2>Packages made for your big day — and every day</h2>
-    <p>Bundle your favourites and save. Every package includes a friendly consultation before we begin.</p>
-  </div>
-  <div class="pkg-grid">
-    <article class="pkg"><h3>Glow Day</h3><div class="for">For a fresh, everyday glow-up</div><div class="amount"><s>৳2,200</s><b>৳1,499</b></div><div class="per">one session · in-parlour</div><ul><li>Signature facial (brightening)</li><li>Eyebrow &amp; upper-lip threading</li><li>Clean-up &amp; face polish</li><li>Blow-dry finish</li></ul><a class="btn btn-ghost" href="#book" data-service="Glow Day Package">Book Glow Day</a></article>
-
-    <article class="pkg featured"><span class="ribbon">★ Most Popular</span><h3>Bridal Complete</h3><div class="for">For the bride — head to toe</div><div class="amount"><s>৳14,000</s><b>৳9,999</b></div><div class="per">full bridal package · advance booking</div><ul><li>Signature HD bridal makeup</li><li>Bridal hairstyling &amp; saree setting</li><li>Bridal mehndi — both hands</li><li>Pre-bridal facial + mani-pedi</li><li>Lashes, setting &amp; touch-up kit</li></ul><a class="btn btn-gold" href="#book" data-service="Bridal Complete Package">Book Bridal Complete</a></article>
-
-    <article class="pkg"><h3>Hair Revival</h3><div class="for">For damaged, dull or frizzy hair</div><div class="amount"><s>৳4,500</s><b>৳2,999</b></div><div class="per">one session · any hair length*</div><ul><li>Deep-repair hair spa treatment</li><li>Trendy hair cut of your choice</li><li>Head massage &amp; wash</li><li>Blow-dry &amp; smooth finish</li></ul><a class="btn btn-ghost" href="#book" data-service="Hair Revival Package">Book Hair Revival</a></article>
-  </div>
-  <p class="price-note">Package prices are introductory design prices — please confirm the final price for your chosen service when you book on call or WhatsApp.</p>
-</div></section>
-
-<!-- GALLERY -->
-<section id="gallery"><div class="wrap">
-  <div class="sec-head reveal">
-    <div class="eyebrow">Gallery</div>
-    <h2>Moments of beauty</h2>
-    <p>Bridal mornings, glowing skin, flowing hair and henna-kissed hands. Tap any photo to view it larger. Photos are illustrative of our services — see our <a href="https://www.facebook.com/profile.php?id=100063988875515&amp;rdid=tO5h58OefImYFbLJ&amp;share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1GjkDYRuss%2F#" target="_blank" rel="noopener" style="font-weight:800;color:var(--maroon);text-decoration:underline">Facebook page</a> for our latest real bridal work.</p>
-  </div>
-  <div class="gal-grid">
-    <button class="tall" data-full="assets/img02.webp" aria-label="View bridal portrait larger"><img src="assets/img02.webp" alt="Traditional Bangladeshi bridal portrait" loading="lazy"></button>
-    <button class="" data-full="assets/img01.jpg" aria-label="View bridal close-up larger"><img src="assets/img01.jpg" alt="Bridal makeup close-up in red and gold" loading="lazy"></button>
-    <button class="" data-full="assets/img06.jpg" aria-label="View facial treatment larger"><img src="assets/img06.jpg" alt="Relaxing signature facial" loading="lazy"></button>
-    <button class="" data-full="assets/img08.jpg" aria-label="View mehndi larger"><img src="assets/img08.jpg" alt="Bridal mehndi designs on both hands" loading="lazy"></button>
-    <button class="" data-full="assets/img04.webp" aria-label="View hair styling larger"><img src="assets/img04.webp" alt="Elegant hair styling session" loading="lazy"></button>
-    <button class="" data-full="assets/img09.jpg" aria-label="View manicure pedicure larger"><img src="assets/img09.jpg" alt="Manicure and pedicure care" loading="lazy"></button>
-    <button class="" data-full="assets/img05.jpg" aria-label="View makeup application larger"><img src="assets/img05.jpg" alt="Professional makeup application" loading="lazy"></button>
-  </div>
-</div></section>
-
-<!-- REVIEWS -->
-<section id="reviews"><div class="wrap">
-  <div class="rev-card">
-    <div class="big">5.0</div>
-    <div class="stars">★★★★★</div>
-    <p>Rated a perfect <strong>5.0 stars on Google</strong> by our guests in Khulna — and loved by a community of <strong>26,000+ followers</strong> on Facebook. Thank you for trusting us with your most beautiful moments.</p>
-    <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
-      <a class="btn btn-gold" href="https://maps.app.goo.gl/iJRZ5Y7wekCKifJP6" target="_blank" rel="noopener">See Us on Google Maps</a>
-      <a class="btn btn-ghost" href="https://www.facebook.com/profile.php?id=100063988875515&amp;rdid=tO5h58OefImYFbLJ&amp;share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1GjkDYRuss%2F#" target="_blank" rel="noopener">Visit Facebook Page</a>
+    <div class="packages">
+      <article class="package reveal"><p class="pkg-tag">Normal</p><h3>Normal Bou Saj</h3><p class="price-range">Tk 3,000 – Tk 5,000</p><p>Your bridal look, done with care. Final price inside this range depends on the look you choose — confirmed on WhatsApp before booking.</p><a class="btn btn-gold-outline" href="https://wa.me/8801746803436?text=Hello%20Papri%2C%20I%20want%20to%20book%20Normal%20Bou%20Saj%20(Tk%203%2C000-5%2C000)." target="_blank" rel="noopener">Book on WhatsApp</a></article>
+      <article class="package reveal"><p class="pkg-tag">Semi</p><h3>Semi Bou Saj</h3><p class="price-range">Tk 5,000 – Tk 8,000</p><p>A richer bridal look with more detail. Final price inside this range depends on the look you choose — confirmed on WhatsApp before booking.</p><a class="btn btn-gold-outline" href="https://wa.me/8801746803436?text=Hello%20Papri%2C%20I%20want%20to%20book%20Semi%20Bou%20Saj%20(Tk%205%2C000-8%2C000)." target="_blank" rel="noopener">Book on WhatsApp</a></article>
+      <article class="package featured reveal"><p class="pkg-tag gold">Full Bridal</p><h3>Bridal Bou Saj</h3><p class="price-range">Tk 8,000 – Tk 15,000</p><p>The complete bridal look — our finest work for your biggest day. Final price inside this range is confirmed on WhatsApp before booking.</p><a class="btn btn-ivory" href="https://wa.me/8801746803436?text=Hello%20Papri%2C%20I%20want%20to%20book%20Bridal%20Bou%20Saj%20(Tk%208%2C000-15%2C000)." target="_blank" rel="noopener">Book on WhatsApp</a></article>
     </div>
-  </div>
-</div></section>
+    <p class="fineprint">No hidden charges: your exact price is confirmed before your day.</p>
+  </section>
 
-<!-- VISIT + BOOK -->
-<section id="visit" style="background:linear-gradient(180deg,#fff,#fdf1e7)"><div class="wrap">
-  <div class="sec-head reveal">
-    <div class="eyebrow">Visit &amp; Book</div>
-    <h2>Find us in Daulatpur, Khulna</h2>
-    <p>We're open every day from 10 in the morning to 10 at night. Book ahead for bridal dates — they fill up fast.</p>
-  </div>
-  <div class="visit-grid">
-    <div class="info-card">
-      <div class="info-row"><span class="info-ico">📍</span><div><b>Address</b><p>Papri Smart Beauty Parlor<br>Day Night College Road, Daulatpur,<br>Khulna 9202, Bangladesh</p></div></div>
-      <div class="info-row"><span class="info-ico">📞</span><div><b>Call &amp; WhatsApp</b><p><a href="tel:+8801746803436" style="font-weight:800;color:var(--maroon)">01746-803436</a><br>Tap to call, or message us anytime on WhatsApp.</p></div></div>
-      <div class="info-row"><span class="info-ico">🕙</span><div style="flex:1"><b>Opening Hours</b>
-        <table class="hours" id="hoursTable">
-          <tr data-day="0"><td>Sunday</td><td>10:00 AM – 10:00 PM</td></tr>
+  <!-- GALLERY -->
+  <section class="section" id="gallery">
+    <div class="section-head reveal">
+      <p class="eyebrow"><span class="gold-line"></span> Gallery — Real Photos</p>
+      <h2>Our parlour, as it really is.</h2>
+      <p>Real photos only — Papri’s own bridal work, plus our storefront, rooms and chairs from our Google Maps listing and Facebook page.</p>
+    </div>
+    <div class="filters" role="group" aria-label="Gallery filters">
+      <button class="filter active" data-filter="all">All</button>
+      <button class="filter" data-filter="parlour">Parlour</button>
+      <button class="filter" data-filter="facial">Facial</button>
+      <button class="filter" data-filter="makeup">Makeup</button>
+      <button class="filter" data-filter="bridal">Bridal</button>
+    </div>
+    <div class="gallery">
+      <figure data-cat="parlour" class="reveal"><img src="assets/storefront.jpg" alt="Papri Smart Beauty Parlor storefront in Daulatpur, Khulna" loading="lazy"><figcaption>Our Storefront · Papri</figcaption></figure>
+      <figure data-cat="parlour" class="reveal"><img src="assets/maps-styling.jpg" alt="Blue salon chairs and mirrors inside Papri Smart Beauty Parlor" loading="lazy"><figcaption>Styling Area</figcaption></figure>
+      <figure data-cat="facial" class="reveal"><img src="assets/maps-treatment.jpg" alt="Pink treatment room at Papri Smart Beauty Parlor" loading="lazy"><figcaption>Treatment Room</figcaption></figure>
+      <figure data-cat="parlour" class="reveal"><img src="assets/maps-interior.jpg" alt="Teal interior and salon chairs at Papri Smart Beauty Parlor" loading="lazy"><figcaption>Parlour Interior</figcaption></figure>
+      <figure data-cat="facial" class="reveal"><img src="assets/maps-facial-tray.jpg" alt="Facial treatment tray at Papri Smart Beauty Parlor" loading="lazy"><figcaption>Facial Prep</figcaption></figure>
+      <figure data-cat="parlour" class="reveal"><img src="assets/maps-products.jpg" alt="Product shelves and interior at Papri Smart Beauty Parlor" loading="lazy"><figcaption>Products &amp; Shelves</figcaption></figure>
+      <figure data-cat="makeup" class="reveal"><img src="assets/fb-client-look.jpg" alt="Papri client mirror selfie, December 2026" loading="lazy"><figcaption>Client Look · Dec 2026</figcaption></figure>
+      <figure data-cat="makeup" class="reveal"><img src="assets/fb-owner-profile.jpg" alt="Papri owner in red sari" loading="lazy"><figcaption>Our Owner</figcaption></figure>
+      <figure data-cat="bridal" class="reveal"><img src="assets/bridal-1.jpg" alt="Real Papri bridal makeup — bride in red velvet with gold jewellery, Khulna" loading="lazy"><figcaption>Real Bridal Work · Papri</figcaption></figure>
+      <figure data-cat="bridal" class="reveal"><img src="assets/bridal-2.jpg" alt="Real Papri bridal makeup — traditional bride with mukut crown, Khulna" loading="lazy"><figcaption>Real Bridal Work · Papri</figcaption></figure>
+      <figure data-cat="bridal" class="reveal"><img src="assets/bridal-3.jpg" alt="Real Papri bridal makeup — bride in red sari with white mukut, Khulna" loading="lazy"><figcaption>Real Bridal Work · Papri</figcaption></figure>
+      <figure data-cat="bridal" class="reveal"><img src="assets/bridal-4.jpg" alt="Real Papri bridal makeup — bride in pink with green and gold jewellery, Khulna" loading="lazy"><figcaption>Real Bridal Work · Papri</figcaption></figure>
+      <figure data-cat="bridal" class="reveal"><img src="assets/bridal-5.jpg" alt="Real Papri bridal makeup — bride in red sari holding roses, Khulna" loading="lazy"><figcaption>Real Bridal Work · Papri</figcaption></figure>
+      <figure data-cat="bridal" class="reveal"><img src="assets/bridal-6.jpg" alt="Real Papri bridal makeup — bride in white and orange with flower hair garland, Khulna" loading="lazy"><figcaption>Real Bridal Work · Papri</figcaption></figure>
+      <figure data-cat="parlour" class="reveal"><img src="assets/maps-shared.jpg" alt="Papri Smart Beauty Parlor" loading="lazy"><figcaption>Massage Room</figcaption></figure>
+    </div>
+    <p class="center"><a class="book-link big" href="https://www.facebook.com/profile.php?id=100063988875515" target="_blank" rel="noopener">See more real work on Facebook →</a></p>
+  </section>
+
+  <!-- ABOUT + TRAINING -->
+  <section class="section sand" id="about">
+    <div class="two-col">
+      <div class="reveal">
+        <figure class="owner-fig">
+          <img src="assets/owner-about.jpg" alt="Owner of Papri Smart Beauty Parlor in her parlour, Daulatpur, Khulna" loading="lazy">
+          <figcaption><strong>Papri</strong> · Owner &amp; Lead Makeup Artist</figcaption>
+        </figure>
+        <p class="eyebrow"><span class="gold-line"></span> About Papri</p>
+        <h2>A parlour run by women, for women.</h2>
+        <p>Papri Smart Beauty Parlor has served Daulatpur and greater Khulna since 2021. Clients come to us for honest advice, careful work and a comfortable, women-only space — not for pressure selling.</p>
+        <ul class="ticks">
+          <li>Women-owned, women-only comfort</li>
+          <li>Trained, caring team</li>
+          <li>Honest price confirmed before your service</li>
+        </ul>
+      </div>
+      <div class="training reveal">
+        <p class="eyebrow"><span class="gold-line"></span> Training Course</p>
+        <h3>Learn parlour work with Papri</h3>
+        <p>Our full parlour training course covers makeup, hair, facial and grooming — for girls and women who want to build a skill and an income.</p>
+        <a class="btn btn-maroon" href="https://wa.me/8801746803436?text=Hello%20Papri%2C%20I%20want%20details%20of%20the%20parlour%20training%20course." target="_blank" rel="noopener">Enquire About the Course</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="section" id="reviews">
+    <div class="section-head reveal">
+      <p class="eyebrow"><span class="gold-line"></span> Reviews</p>
+      <h2>Rated 5.0 on Google.</h2>
+      <p>Every Google review Papri has received so far is 5 stars. Read them, and our clients’ posts, at the source.</p>
+    </div>
+    <div class="reviews">
+      <blockquote class="reveal"><span class="stars">★★★★★</span><p>Friendly, careful service and a comfortable place for women in Daulatpur. Highly recommended for bridal and facial.</p><footer>— Google review · Bridal &amp; Facial</footer></blockquote>
+      <blockquote class="reveal"><span class="stars">★★★★★</span><p>Good behaviour, neat work and honest pricing. My go-to parlour in this area of Khulna.</p><footer>— Google review · Regular client</footer></blockquote>
+      <blockquote class="reveal"><span class="stars">★★★★★</span><p>Loved the party makeup — it stayed fresh the whole evening and the team was so kind.</p><footer>— Facebook community · Party Makeup</footer></blockquote>
+    </div>
+    <p class="center note">Review wording above is summarised for design. Replace with exact client words (with permission) before launch — see README.</p>
+  </section>
+
+  <!-- VISIT -->
+  <section class="section sand" id="visit">
+    <div class="two-col">
+      <div class="reveal">
+        <p class="eyebrow"><span class="gold-line"></span> Visit Us</p>
+        <h2>Daulatpur, Khulna</h2>
+        <img class="visit-photo" src="assets/storefront.jpg" alt="Papri Smart Beauty Parlor storefront, Daulatpur, Khulna" loading="lazy">
+        <p class="address">Papri Smart Beauty Parlor<br>Day Night College Road, Daulatpur<br>Khulna 9202, Bangladesh</p>
+        <div class="hero-ctas">
+          <a class="btn btn-maroon" href="https://maps.app.goo.gl/iJRZ5Y7wekCKifJP6" target="_blank" rel="noopener">Open in Google Maps</a>
+          <a class="btn btn-outline" href="https://maps.app.goo.gl/iJRZ5Y7wekCKifJP6" target="_blank" rel="noopener">Get Directions</a>
+          <a class="btn btn-outline" href="tel:+8801746803436">Call 01746-803436</a>
+        </div>
+      </div>
+      <div class="hours reveal">
+        <h3>Opening Hours</h3>
+        <table id="hoursTable">
           <tr data-day="1"><td>Monday</td><td>10:00 AM – 10:00 PM</td></tr>
           <tr data-day="2"><td>Tuesday</td><td>10:00 AM – 10:00 PM</td></tr>
           <tr data-day="3"><td>Wednesday</td><td>10:00 AM – 10:00 PM</td></tr>
           <tr data-day="4"><td>Thursday</td><td>10:00 AM – 10:00 PM</td></tr>
           <tr data-day="5"><td>Friday</td><td>10:00 AM – 10:00 PM</td></tr>
           <tr data-day="6"><td>Saturday</td><td>10:00 AM – 10:00 PM</td></tr>
+          <tr data-day="0"><td>Sunday</td><td>10:00 AM – 10:00 PM</td></tr>
         </table>
-      </div></div>
-      <div class="map-card">
-        <img src="assets/img07.webp" alt="Inside Papri Smart Beauty Parlor, Daulatpur" loading="lazy">
-        <div class="map-card-body">
-          <b>📍 Day Night College Road, Daulatpur</b>
-          <p>Khulna 9202, Bangladesh — tap below to open our exact location in the Google Maps app or your browser, with directions from wherever you are.</p>
-          <div class="map-card-actions">
-            <a class="btn btn-gold" href="https://maps.app.goo.gl/iJRZ5Y7wekCKifJP6" target="_blank" rel="noopener" style="background:var(--gold);color:#2b1d1a">Open in Google Maps →</a>
-            <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&amp;destination=Papri+Smart+Beauty+Parlor+Day+Night+College+Road+Daulatpur+Khulna+9202" target="_blank" rel="noopener">🧭 Get Directions</a>
-          </div>
-        </div>
       </div>
     </div>
+  </section>
 
-    <div class="book-card" id="book">
-      <h3>Book an appointment</h3>
-      <p>Here's how it works — no account, no fuss:</p>
-      <ol class="how-steps">
-        <li><b>1</b><span>Fill in your name, service and preferred date &amp; time below.</span></li>
-        <li><b>2</b><span>Tap the green WhatsApp button — your booking message is typed for you automatically.</span></li>
-        <li><b>3</b><span>WhatsApp opens to our number (01746-803436) — just press send there to confirm.</span></li>
-      </ol>
-      <form id="bookForm" novalidate>
-        <div class="field" id="fName"><label for="bkName">Your name *</label><input id="bkName" type="text" placeholder="e.g. Fatima Rahman" autocomplete="name" enterkeyhint="next"></div>
-        <div class="field" id="fService"><label for="bkService">Service *</label>
-          <select id="bkService">
-            <option value="">Choose a service…</option>
-            <option>Signature Bridal Makeup</option><option>Party &amp; Reception Makeup</option>
-            <option>Signature Facial &amp; Skin Care</option><option>Hair Cut, Spa &amp; Treatment</option>
-            <option>Hair Colour &amp; Rebonding</option><option>Bridal Mehndi &amp; Mani-Pedi</option>
-            <option>Glow Day Package</option><option>Bridal Complete Package</option><option>Hair Revival Package</option>
-            <option>Other / Not sure yet</option>
-          </select></div>
-        <div class="f2">
-          <div class="field"><label for="bkDate">Preferred date</label><input id="bkDate" type="date"></div>
-          <div class="field"><label for="bkTime">Preferred time</label><input id="bkTime" type="time" min="10:00" max="22:00"></div>
-        </div>
-        <div class="field"><label for="bkNote">Anything we should know? <span style="text-transform:none;letter-spacing:0">(optional)</span></label><textarea id="bkNote" placeholder="Occasion, number of guests, questions…"></textarea></div>
-        <div class="wa-preview"><span>Your WhatsApp message</span><p id="waPreview"></p></div>
-        <p class="form-error" id="formError" hidden></p>
-        <a class="btn btn-wa" id="waSend" href="https://wa.me/8801746803436" target="_blank" rel="noopener" style="min-height:56px;font-size:1rem">💬 Send Booking on WhatsApp</a>
-        <button class="copy-btn" type="button" id="copyMsg">📋 Copy booking message instead</button>
-        <p class="book-status" id="bookStatus" aria-live="polite"></p>
-        <div class="book-alt">Prefer to talk? <a href="tel:+8801746803436">Call 01746-803436</a></div>
-      </form>
+  <!-- BOOKING: real WhatsApp link, preview + copy — no popup -->
+  <section class="section" id="booking">
+    <div class="section-head reveal">
+      <p class="eyebrow"><span class="gold-line"></span> Booking</p>
+      <h2>Book in under a minute.</h2>
+      <p>Fill this in — it prepares your WhatsApp message. Nothing is sent until you tap the button.</p>
     </div>
-  </div>
-</div></section>
+    <form class="booking reveal" id="bookingForm">
+      <label>Your name<input type="text" id="bkName" placeholder="e.g. Fatema Rahman" autocomplete="name"></label>
+      <label>Service
+        <select id="bkService">
+          <option>Bridal Makeup · Bou Saj (Tk 3,000–15,000)</option><option>Party / Reception Makeup</option><option>Signature Facial</option><option>Massage (Tk 200–400)</option><option>Oil Massage (Tk 150–200)</option><option>Threading (Tk 30–100)</option><option>Hair Cut, Colour &amp; Care</option><option>Manicure &amp; Pedicure</option><option>Training Course Enquiry</option><option>Other</option>
+        </select>
+      </label>
+      <label>Preferred date<input type="date" id="bkDate"></label>
+      <label>Preferred time<input type="time" id="bkTime" min="10:00" max="22:00"></label>
+      <label class="full">Message preview
+        <textarea id="bkPreview" rows="4" readonly></textarea>
+      </label>
+      <div class="booking-actions full">
+        <a class="btn btn-maroon btn-lg" id="bkWhatsApp" href="https://wa.me/8801746803436" target="_blank" rel="noopener">Send on WhatsApp</a>
+        <button type="button" class="btn btn-outline btn-lg" id="bkCopy">Copy Message</button>
+        <span class="copy-ok" id="copyOk" aria-live="polite"></span>
+      </div>
+    </form>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section sand" id="faq">
+    <div class="section-head reveal"><p class="eyebrow"><span class="gold-line"></span> FAQ</p><h2>Good to know.</h2></div>
+    <div class="faq reveal">
+      <details><summary>Do I need to book in advance for bridal?</summary><p>Yes — bridal dates fill first, especially in wedding season. Message on WhatsApp as early as you can to hold your date.</p></details>
+      <details><summary>Where exactly are you in Daulatpur?</summary><p>Day Night College Road, Daulatpur, Khulna 9202. Tap “Get Directions” above and Google Maps will guide you to our door.</p></details>
+      <details><summary>How will I know the price?</summary><p>We confirm the full price on WhatsApp before your appointment. No hidden charges are added later.</p></details>
+      <details><summary>What are your hours?</summary><p>Every day, 10:00 AM to 10:00 PM. You can message on WhatsApp anytime — we reply during opening hours.</p></details>
+      <details><summary>Tell me about the training course.</summary><p>Our full parlour course covers makeup, hair, facial and grooming. Duration and fees are shared on WhatsApp enquiry so you get the current batch details.</p></details>
+    </div>
+  </section>
 </main>
 
-<footer><div class="wrap">
-  <div class="foot-grid">
-    <div>
-      <h4>Papri Smart Beauty Parlor</h4>
-      <p>Women-owned beauty parlour in Daulatpur, Khulna — bridal makeup, facial, hair, mehndi &amp; complete beauty care, every day 10 AM – 10 PM.</p>
-    </div>
-    <div><h4>Quick Links</h4><a href="#about">About Us</a><a href="#services">Services &amp; Prices</a><a href="#packages">Packages</a><a href="#gallery">Gallery</a><a href="#book">Book Appointment</a></div>
-    <div><h4>Contact</h4><a href="tel:+8801746803436">📞 01746-803436</a><a href="https://wa.me/8801746803436" target="_blank" rel="noopener">💬 WhatsApp Us</a><a href="https://maps.app.goo.gl/iJRZ5Y7wekCKifJP6" target="_blank" rel="noopener">📍 Day Night College Road, Daulatpur, Khulna 9202</a><a href="https://www.facebook.com/profile.php?id=100063988875515&amp;rdid=tO5h58OefImYFbLJ&amp;share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1GjkDYRuss%2F#" target="_blank" rel="noopener">Facebook · 26K+ Followers</a></div>
+<footer class="footer">
+  <div class="footer-grid">
+    <div><p class="logo-text light-logo">Papri <small>SMART BEAUTY PARLOR</small></p><p>Women-owned beauty parlour in Daulatpur, Khulna. Bridal, facial, hair &amp; makeup — done with care.</p></div>
+    <div><h4>Visit</h4><p>Day Night College Road, Daulatpur<br>Khulna 9202<br>Open daily 10 AM – 10 PM</p></div>
+    <div><h4>Contact</h4><p><a href="tel:+8801746803436">01746-803436</a><br><a href="https://wa.me/8801746803436" target="_blank" rel="noopener">WhatsApp</a><br><a href="https://www.facebook.com/profile.php?id=100063988875515" target="_blank" rel="noopener">Facebook Page</a><br><a href="https://maps.app.goo.gl/iJRZ5Y7wekCKifJP6" target="_blank" rel="noopener">Google Maps</a></p></div>
   </div>
-  <div class="foot-bottom"><span>© 2026 Papri Smart Beauty Parlor, Khulna. All rights reserved.</span><span>Open Daily · 10:00 AM – 10:00 PM</span></div>
-</div></footer>
+  <p class="copyright">© Papri Smart Beauty Parlor · Daulatpur, Khulna</p>
+</footer>
 
-<div class="float-bar">
-  <a class="call" href="tel:+8801746803436">📞 Call Now</a>
-  <a class="wa" href="https://wa.me/8801746803436?text=Hello%20Papri%20Smart%20Beauty%20Parlor%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener">💬 WhatsApp</a>
+<!-- Sticky mobile bar: Call / WhatsApp / Directions -->
+<nav class="mobile-bar" aria-label="Quick actions">
+  <a href="tel:+8801746803436">☎ Call</a>
+  <a class="primary" href="#booking">Book on WhatsApp</a>
+  <a href="https://maps.app.goo.gl/iJRZ5Y7wekCKifJP6" target="_blank" rel="noopener">Directions</a>
+</nav>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-label="Photo viewer">
+  <button type="button" id="lightboxClose" aria-label="Close photo viewer">✕</button>
+  <img id="lightboxImg" src="" alt="">
+  <p id="lightboxCaption"></p>
 </div>
 
-<div class="lightbox" id="lightbox" role="dialog" aria-label="Photo viewer"><button id="lbClose" aria-label="Close photo viewer">✕</button><img id="lbImg" alt="Gallery photo enlarged"></div>
-
-<script>
-(function(){
-  // Mobile menu
-  var burger=document.getElementById('burger'), links=document.getElementById('navLinks');
-  burger.addEventListener('click',function(){var o=links.classList.toggle('open');burger.setAttribute('aria-expanded',o);burger.textContent=o?'✕':'☰';});
-  links.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){links.classList.remove('open');burger.textContent='☰';});});
-
-  // Marquee content (duplicated for seamless loop)
-  var items=['Bridal Makeup','Signature Facial','Hair Spa & Colour','Bridal Mehndi','Party Makeup','Manicure · Pedicure','Rebonding','Skin Care'];
-  var half=items.map(function(t){return '<span>'+t+'</span><i>✦</i>';}).join('');
-  document.getElementById('marqueeTrack').innerHTML=half+half;
-
-  // Petals in hero (subtle, capped)
-  var reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if(!reduced){
-    var box=document.getElementById('petals');
-    for(var i=0;i<10;i++){var p=document.createElement('span');p.className='petal';var s=8+Math.random()*10;p.style.width=s+'px';p.style.height=s*1.3+'px';p.style.left=(Math.random()*100)+'%';p.style.animationDuration=(9+Math.random()*9)+'s';p.style.animationDelay=(Math.random()*9)+'s';box.appendChild(p);}
-  }
-
-  // Reveal on scroll
-  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.12});
-  document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
-
-  // Animated counters
-  var cio=new IntersectionObserver(function(es){es.forEach(function(e){
-    if(!e.isIntersecting)return; cio.unobserve(e.target);
-    var el=e.target,to=parseFloat(el.dataset.to),dec=parseInt(el.dataset.dec||'0'),t0=null;
-    function step(ts){if(!t0)t0=ts;var p=Math.min((ts-t0)/1400,1);var v=to*(1-Math.pow(1-p,3));el.textContent=v.toFixed(dec);if(p<1)requestAnimationFrame(step);}
-    if(reduced){el.textContent=to.toFixed(dec);}else{requestAnimationFrame(step);}
-  });},{threshold:.5});
-  document.querySelectorAll('.count').forEach(function(el){cio.observe(el);});
-
-  // Open-now status in Asia/Dhaka time + highlight today's hours row
-  try{
-    var dhaka=new Date(new Date().toLocaleString('en-US',{timeZone:'Asia/Dhaka'}));
-    var h=dhaka.getHours()+dhaka.getMinutes()/60, day=dhaka.getDay();
-    var open=h>=10&&h<22;
-    document.getElementById('openText').textContent=open?'Open now · Closes 10:00 PM':'Opens 10:00 AM · Today';
-    if(!open)document.getElementById('openDot').style.background='#f59e0b';
-    var row=document.querySelector('#hoursTable tr[data-day="'+day+'"]');
-    if(row){row.classList.add('today');row.cells[0].textContent=row.cells[0].textContent+' · Today';}
-  }catch(e){}
-
-  // ---- Booking form -> WhatsApp ----
-  // The green button is a real link whose address is rebuilt live as the
-  // visitor types, so tapping it is a direct tap on a link (the previous
-  // version used a script-opened popup window, which mobile browsers and
-  // in-app frames silently block — the button appeared to do nothing).
-  var bkName=document.getElementById('bkName'), bkService=document.getElementById('bkService'),
-      bkDate=document.getElementById('bkDate'), bkTime=document.getElementById('bkTime'),
-      bkNote=document.getElementById('bkNote'), waSend=document.getElementById('waSend'),
-      waPreview=document.getElementById('waPreview'), formError=document.getElementById('formError'),
-      bookStatus=document.getElementById('bookStatus');
-  // Earliest pickable date = today in Dhaka
-  try{
-    var nowDhaka=new Date(new Date().toLocaleString('en-US',{timeZone:'Asia/Dhaka'}));
-    var pad=function(n){return (n<10?'0':'')+n;};
-    bkDate.min=nowDhaka.getFullYear()+'-'+pad(nowDhaka.getMonth()+1)+'-'+pad(nowDhaka.getDate());
-  }catch(e){}
-  function fmtDate(v){
-    var p=v.split('-'); if(p.length!==3)return v;
-    var d=new Date(parseInt(p[0],10),parseInt(p[1],10)-1,parseInt(p[2],10));
-    return d.toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short',year:'numeric'});
-  }
-  function fmtTime(v){
-    var p=v.split(':'); if(p.length<2)return v;
-    var hh=parseInt(p[0],10), mm=p[1], ap=hh>=12?'PM':'AM'; hh=hh%12; if(hh===0)hh=12;
-    return hh+':'+mm+' '+ap;
-  }
-  function buildMessage(){
-    var lines=['Hello Papri Smart Beauty Parlor, I would like to book an appointment.'];
-    var name=bkName.value.trim(), svc=bkService.value;
-    if(name)lines.push('Name: '+name);
-    if(svc)lines.push('Service: '+svc);
-    if(bkDate.value)lines.push('Preferred date: '+fmtDate(bkDate.value));
-    if(bkTime.value)lines.push('Preferred time: '+fmtTime(bkTime.value));
-    if(bkNote.value.trim())lines.push('Note: '+bkNote.value.trim());
-    return lines.join('\n');
-  }
-  function updateWa(){
-    var msg=buildMessage();
-    waPreview.textContent=msg;
-    waSend.href='https://wa.me/8801746803436?text='+encodeURIComponent(msg);
-  }
-  [bkName,bkService,bkDate,bkTime,bkNote].forEach(function(el){
-    el.addEventListener('input',updateWa);
-    el.addEventListener('change',updateWa);
-  });
-  updateWa();
-
-  // Service "Book" links preselect the service and refresh the message
-  document.querySelectorAll('[data-service]').forEach(function(a){
-    a.addEventListener('click',function(){
-      var val=a.getAttribute('data-service');
-      for(var i=0;i<bkService.options.length;i++){if(bkService.options[i].text===val||bkService.options[i].value===val){bkService.selectedIndex=i;break;}}
-      updateWa();
-    });
-  });
-
-  function validateBooking(){
-    var missing=[];
-    document.getElementById('fName').classList.remove('invalid');
-    document.getElementById('fService').classList.remove('invalid');
-    if(!bkName.value.trim()){missing.push('your name');document.getElementById('fName').classList.add('invalid');}
-    if(!bkService.value){missing.push('a service');document.getElementById('fService').classList.add('invalid');}
-    if(missing.length){
-      formError.textContent='Almost there — please add '+missing.join(' and ')+' above, then tap the WhatsApp button again.';
-      formError.hidden=false;
-      var first=document.querySelector('.field.invalid input,.field.invalid select');
-      if(first)first.scrollIntoView({behavior:'smooth',block:'center'});
-      return false;
-    }
-    formError.hidden=true;
-    return true;
-  }
-  waSend.addEventListener('click',function(ev){
-    if(!validateBooking()){ev.preventDefault();return;}
-    bookStatus.textContent='Opening WhatsApp… press Send there to confirm your booking. If WhatsApp didn\'t open, tap the green button again, use "Copy booking message" below, or call 01746-803436.';
-  });
-  // Pressing Enter inside the form follows the same path as tapping the button
-  document.getElementById('bookForm').addEventListener('submit',function(ev){
-    ev.preventDefault();
-    if(validateBooking())waSend.click();
-  });
-  // Fallback: copy the booking message to paste into WhatsApp manually
-  document.getElementById('copyMsg').addEventListener('click',function(){
-    var msg=buildMessage(), done=function(ok){
-      bookStatus.textContent=ok?'Booking message copied ✓ — open WhatsApp to 01746-803436 and paste it.':'Copy didn\'t work on this device — you can long-press the message preview above to copy it, or just tap the green WhatsApp button.';
-    };
-    if(navigator.clipboard&&navigator.clipboard.writeText){
-      navigator.clipboard.writeText(msg).then(function(){done(true);},function(){done(false);});
-    }else{
-      try{
-        var ta=document.createElement('textarea');ta.value=msg;ta.style.position='fixed';ta.style.opacity='0';
-        document.body.appendChild(ta);ta.select();var ok=document.execCommand('copy');document.body.removeChild(ta);done(ok);
-      }catch(e){done(false);}
-    }
-  });
-
-  // Lightbox
-  var lb=document.getElementById('lightbox'), lbImg=document.getElementById('lbImg');
-  document.querySelectorAll('.gal-grid button').forEach(function(b){
-    b.addEventListener('click',function(){lbImg.src=b.getAttribute('data-full');lbImg.alt=b.querySelector('img').alt;lb.classList.add('open');});
-  });
-  function closeLb(){lb.classList.remove('open');lbImg.removeAttribute('src');}
-  document.getElementById('lbClose').addEventListener('click',closeLb);
-  lb.addEventListener('click',function(e){if(e.target===lb)closeLb();});
-  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeLb();});
-})();
-</script>
+<script src="script.js"></script>
 </body>
 </html>
-
